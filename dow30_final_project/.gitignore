@@ -1,0 +1,8 @@
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+.env
+data/raw/prices/*.csv
+data/raw/fred/*.csv
+data/processed/*.csv
+.venv/
